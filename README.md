@@ -5,12 +5,12 @@ Biological Systems via Physics-Informed Neural Networks".
 
 | Notebook | Content |
 |---|---|
-| LV_L1.ipynb | Lotka-Volterra, L1 scheme |
-| LV_L2.ipynb | Lotka-Volterra, L2 scheme |
-| HT_L1.ipynb | Holling-Tanner, L1 scheme |
-| HT_L2.ipynb | Holling-Tanner, L2 scheme |
-| HT_extra_tests.ipynb | Ablation, other orders, sparse data, least squares |
-| LV_extra_tests.ipynb | Lotka-Volterra at alpha = 0.9 and 0.7 |
+| LV L1.ipynb | Lotka-Volterra, L1 scheme |
+| LV L2.ipynb | Lotka-Volterra, L2 scheme |
+| HT L1.ipynb | Holling-Tanner, L1 scheme |
+| HT L2.ipynb | Holling-Tanner, L2 scheme |
+| HT extra tests.ipynb | Ablation, other orders, sparse data, least squares |
+| LV extra tests.ipynb | Lotka-Volterra at alpha = 0.9 and 0.7 |
 
 Synthetic data are generated inside each notebook.
 
